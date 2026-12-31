@@ -560,9 +560,11 @@ def collect(task_id: str, args) -> None:
                 raise Stop(f"The model could not make this clip, and it is refunded: {reason}", "failed")
             if 0 < status < 500 and status not in (200, 408, 429):
                 raise refusal(status, body)
-            if state and state != last:
-                log(state.replace("_", " "))
-                last = state
+            # A job that waits for its turn is "queued" or "unknown".
+            words = "waiting" if state in ("queued", "unknown") else state.replace("_", " ")
+            if words and words != last:
+                log(words)
+                last = words
             if time.monotonic() >= deadline:
                 raise Stop("The clip is still being made. Don't order it again, fetch it later", "running")
             time.sleep(POLL_SECONDS)

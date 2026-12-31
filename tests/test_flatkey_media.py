@@ -285,6 +285,12 @@ class FlatkeyMediaTest(unittest.TestCase):
         self.assertIn("fetch task_1 --output demos/coast.mp4", log)
         self.assertEqual([c["key"] for c in self.sent("GET /storage/clip.mp4")], [""])
 
+    def test_job_that_waits_for_its_turn(self):
+        StandIn.states = ["queued", "unknown", "in_progress", "completed"]
+        code, _, log = self.run_tool('video --prompt "Coast" -o coast.mp4')
+        self.assertEqual((code, log.count("-> waiting"), log.count("-> in progress")), (0, 1, 1))
+        self.assertNotIn("unknown", log)
+
     def test_clip_between_two_frames(self):
         self.run_tool('video --prompt "Dusk" --input day.jpg --last-frame mug.png --sound -o a.mp4')
         body = self.sent_body("POST /v1/videos")

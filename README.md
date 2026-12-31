@@ -70,7 +70,9 @@ Add `--dry-run` to see an order and its price without sending it. More examples,
 python -m unittest discover tests
 ```
 
-They run the script against a stand-in for the API, without a key and without cost. This first version has not been tried with the live models yet.
+They run the script against a stand-in for the API, without a key and without cost.
+
+On December 31, 2026, the script also ran with the live models. It made images with GPT Image 2.6, Nano Banana 3 and Seedream 5.0, the last two with a picture as reference, and a five-second clip with Seedance 2.0 Mini from the first frame. The four orders cost $0.25. The other models and the skill inside Claude Code have not been tried live yet.
 
 ## Links
 
