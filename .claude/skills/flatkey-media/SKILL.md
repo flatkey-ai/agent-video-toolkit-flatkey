@@ -78,7 +78,8 @@ For several clips, order each one with `--wait 0`, note its `task_id` from `--js
 | `seedance-2.0-mini` (default), `seedance-2.0-fast` | clips | 720p, 480p | 4 to 15 | up to 9 | |
 | `seedance-2.0` | clips | 720p, 480p, 1080p, 4k | 4 to 15 | up to 9 | |
 | `seedance-2.5` | clips | 720p, 480p, 1080p | 4 to 30 | up to 9 | Keeps the shape of `--input` |
-| `kling-4.0-flash`, `kling-4.0` | clips | 720p, 1080p | 3 to 30 | none | Keeps the shape of `--input`, no `--ratio` |
+| `kling-4.0` | clips | 720p, 1080p | 3 to 30 | none | Keeps the shape of `--input`, no `--ratio` |
+| `kling-4.0-flash` | clips | 720p | 3 to 30 | none | Same as Kling 4.0, for less |
 | `wan3.0-video`, `wan3.0-video-prime` | clips | 720p, 480p, 1080p | 2 to 30 | up to 10 | |
 | `happywan`, `happywan-prime` | clips | 720p, 480p, 1080p | 2 to 45 | up to 10 | |
 | `MiniMax-H3` | clips | 768P, 2K | 4 to 15 | up to 9 | |

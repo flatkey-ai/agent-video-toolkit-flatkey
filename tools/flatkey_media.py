@@ -124,7 +124,7 @@ CLIPS = {
     "seedance-2.0-fast": Clip(("720p", "480p"), (4, 15), **SEEDANCE),
     "seedance-2.0": Clip(("720p", "480p", "1080p", "4k"), (4, 15), **SEEDANCE),
     "seedance-2.5": Clip(("720p", "480p", "1080p"), (4, 30), **SEEDANCE),
-    "kling-4.0-flash": Clip(("720p", "1080p"), (3, 30), plain=True),
+    "kling-4.0-flash": Clip(("720p",), (3, 30), plain=True),
     "kling-4.0": Clip(("720p", "1080p"), (3, 30), plain=True),
     "wan3.0-video": Clip(seconds=(2, 30), **WAN),
     "wan3.0-video-prime": Clip(seconds=(2, 30), **WAN),

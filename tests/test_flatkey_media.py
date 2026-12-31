@@ -427,6 +427,7 @@ class FlatkeyMediaTest(unittest.TestCase):
             'image --prompt A -o a.png' + ' --reference mug.png' * 11: "at most 10",
             'video --prompt A --seconds 20 -o a.mp4': "4 to 15 seconds",
             'video --prompt A --resolution 1080p -o a.mp4': "720p, 480p",
+            'video --prompt A --model kling-4.0-flash --resolution 1080p -o a.mp4': "720p",
             'video --prompt A --last-frame mug.png -o a.mp4': "needs --input",
             'video --prompt A --input mug.png --reference mug.png -o a.mp4': "don't take both",
             'video --prompt A --model kling-4.0 --reference mug.png -o a.mp4': "no --reference",
